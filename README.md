@@ -14,12 +14,6 @@
   <img alt="$ cat sobre.txt Engenheiro de segurança com origem em infraestrutura e DevOps. Gestão de vulnerabilidades e segurança na AWS: priorizo risco, descubro o dono de cada problema e automatizo o caminho até a correção. $ ls -1 ~/o-que-faco/ vulnerabilidades/  priorizar por exposição e exploração, não só por CVSS cloud-aws/         detecção, logs, WAF e o custo de cada controle automacao/         Python para integrar ferramentas e tirar trabalho manual conhecimento/      wiki de segurança operada com agentes de IA $ ls stack/ python/  aws/  terraform/  docker/  kubernetes/  ansible/  linux/" src="assets/apresentacao-dark.svg">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/principios-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/principios-light.svg">
-  <img alt="# nada de segredo ou dado real no repositório $ git commit -m &quot;ajusta importação&quot; ✖ pre-commit: dado real detectado em .env.local, commit bloqueado # app privado: só pela rede privada, sem abrir porta na internet $ ss -tln | grep 3000 LISTEN 127.0.0.1:3000   # só loopback; acesso pela tailnet com HTTPS # entrega separada da aplicação, e imagem sempre com tag imutável $ docker load &lt; app-2026.11.14-3f2a9c1.tar  # o CI só envia a imagem $ ./aplicar.sh app:2026.11.14-3f2a9c1       # uma pessoa aplica, nunca :latest # backup só vale depois de uma restauração ensaiada $ ./restaurar.sh --ensaio ✔ restauração ensaiada fora do servidor e registrada" src="assets/principios-dark.svg">
-</picture>
-
 ## 🛠️ Projetos
 
 <div align="center">
@@ -33,11 +27,6 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/proj-cotacao-btc-satoshi-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/proj-cotacao-btc-satoshi-light.svg">
   <img alt="Calculadora Satoshi. Converte satoshis em reais com a cotação do Bitcoin em tempo real. No ar: abre o site calculadorasatoshi.com." src="assets/proj-cotacao-btc-satoshi-dark.svg" width="420">
-</picture></a>
-<a href="https://carreirorco.github.io"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-blog-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/proj-blog-light.svg">
-  <img alt="Blog. Linux, Ansible e Kubernetes, voltando a escrever. No ar: abre o site carreirorco.github.io." src="assets/proj-blog-dark.svg" width="420">
 </picture></a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/proj-wiki-seguranca-dark.svg">
@@ -60,9 +49,9 @@
   <img alt="karreiro-kb. Wiki pessoal com LLM e Obsidian: ingestão de fontes, mapas, revisão periódica e sincronização por hooks. Código privado, mostro numa conversa." src="assets/proj-karreiro-kb-dark.svg" width="420">
 </picture>
 
-**No ar:** [Agenda de Missas](https://agenda.saojudaspederneiras.com.br) · [Calculadora Satoshi](https://calculadorasatoshi.com) · [Blog](https://carreirorco.github.io)
+**Agenda de Missas:** [link](https://agenda.saojudaspederneiras.com.br) · [repo](https://github.com/carreirorco/agenda-missas)
 
-**Código aberto:** [agenda-missas](https://github.com/carreirorco/agenda-missas) · [cotacao-btc-satoshi](https://github.com/carreirorco/cotacao-btc-satoshi)
+**Calculadora Satoshi:** [link](https://calculadorasatoshi.com) · [repo](https://github.com/carreirorco/cotacao-btc-satoshi)
 
 </div>
 
