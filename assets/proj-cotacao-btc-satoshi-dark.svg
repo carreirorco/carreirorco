@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="212" viewBox="0 0 430 212" role="img" aria-labelledby="t d">
+<title id="t">Calculadora Satoshi</title><desc id="d">Calculadora Satoshi. Converte satoshis em reais com a cotação do Bitcoin em tempo real. No ar: abre o site calculadorasatoshi.com.</desc>
+<style>text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace}</style>
+<rect x="1" y="1" width="428" height="210" rx="10" fill="#0a1812" stroke="#1f3a2c" stroke-width="1.5"/>
+<path d="M1 11a10 10 0 0 1 10-10h408a10 10 0 0 1 10 10v26H1z" fill="#0d1f17"/>
+<line x1="1" y1="37" x2="429" y2="37" stroke="#1f3a2c"/>
+<circle cx="22" cy="19" r="5" fill="#4b6e59"/><circle cx="40" cy="19" r="5" fill="#4b6e59"/><circle cx="58" cy="19" r="5" fill="#4b6e59"/>
+<text x="80" y="24" font-size="13" fill="#9bbba7">~/projetos/cotacao-btc-satoshi</text>
+<text x="22" y="66" font-size="17" font-weight="700" fill="#7ad9a1">Calculadora Satoshi</text>
+<text x="22" y="96" font-size="15" fill="#9bbba7" xml:space="preserve">Converte satoshis em reais com a cotação</text>
+<text x="22" y="120" font-size="15" fill="#9bbba7" xml:space="preserve">do Bitcoin em tempo real.</text>
+<line x1="1" y1="172" x2="429" y2="172" stroke="#1f3a2c"/>
+<text x="22" y="192" font-size="13" xml:space="preserve"><tspan fill="#4fb87c">[no ar]</tspan><tspan fill="#e1ece4"> ↗ calculadorasatoshi.com</tspan></text>
+</svg>

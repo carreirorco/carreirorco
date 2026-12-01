@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="t d">
+<title id="t">rafael@floresta: ~</title><desc id="d">$ cat sobre.txt Engenheiro de segurança com origem em infraestrutura e DevOps. Gestão de vulnerabilidades e segurança na AWS: priorizo risco, descubro o dono de cada problema e automatizo o caminho até a correção. $ ls -1 ~/o-que-faco/ vulnerabilidades/  priorizar por exposição e exploração, não só por CVSS cloud-aws/         detecção, logs, WAF e o custo de cada controle automacao/         Python para integrar ferramentas e tirar trabalho manual conhecimento/      wiki de segurança operada com agentes de IA $ ls stack/ python/  aws/  terraform/  docker/  kubernetes/  ansible/  linux/</desc>
+<style>text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace}</style>
+<rect x="1" y="1" width="898" height="406" rx="10" fill="#0a1812" stroke="#1f3a2c" stroke-width="1.5"/>
+<path d="M1 11a10 10 0 0 1 10-10h878a10 10 0 0 1 10 10v26H1z" fill="#0d1f17"/>
+<line x1="1" y1="37" x2="899" y2="37" stroke="#1f3a2c"/>
+<circle cx="22" cy="19" r="5" fill="#4b6e59"/><circle cx="40" cy="19" r="5" fill="#4b6e59"/><circle cx="58" cy="19" r="5" fill="#4b6e59"/>
+<text x="80" y="24" font-size="13" fill="#9bbba7">rafael@floresta: ~</text>
+<text x="24" y="64" font-size="16" xml:space="preserve"><tspan fill="#4fb87c">$ </tspan><tspan fill="#e1ece4">cat sobre.txt</tspan></text>
+<text x="24" y="92" font-size="16" fill="#9bbba7" xml:space="preserve">Engenheiro de segurança com origem em infraestrutura e DevOps.</text>
+<text x="24" y="120" font-size="16" fill="#9bbba7" xml:space="preserve">Gestão de vulnerabilidades e segurança na AWS: priorizo risco,</text>
+<text x="24" y="148" font-size="16" fill="#9bbba7" xml:space="preserve">descubro o dono de cada problema e automatizo o caminho até a correção.</text>
+<text x="24" y="190" font-size="16" xml:space="preserve"><tspan fill="#4fb87c">$ </tspan><tspan fill="#e1ece4">ls -1 ~/o-que-faco/</tspan></text>
+<text x="24" y="218" font-size="16" xml:space="preserve"><tspan fill="#7ad9a1">vulnerabilidades/  </tspan><tspan fill="#9bbba7">priorizar por exposição e exploração, não só por CVSS</tspan></text>
+<text x="24" y="246" font-size="16" xml:space="preserve"><tspan fill="#7ad9a1">cloud-aws/         </tspan><tspan fill="#9bbba7">detecção, logs, WAF e o custo de cada controle</tspan></text>
+<text x="24" y="274" font-size="16" xml:space="preserve"><tspan fill="#7ad9a1">automacao/         </tspan><tspan fill="#9bbba7">Python para integrar ferramentas e tirar trabalho manual</tspan></text>
+<text x="24" y="302" font-size="16" xml:space="preserve"><tspan fill="#7ad9a1">conhecimento/      </tspan><tspan fill="#9bbba7">wiki de segurança operada com agentes de IA</tspan></text>
+<text x="24" y="344" font-size="16" xml:space="preserve"><tspan fill="#4fb87c">$ </tspan><tspan fill="#e1ece4">ls stack/</tspan></text>
+<text x="24" y="372" font-size="16" fill="#9bbba7" xml:space="preserve">python/  aws/  terraform/  docker/  kubernetes/  ansible/  linux/</text>
+</svg>
