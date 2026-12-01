@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="254" viewBox="0 0 900 254" role="img" aria-labelledby="t d">
+<title id="t">rafael@floresta: ~/principios</title><desc id="d">$ cat principios.md  # o que aprendi construindo meus próprios sistemas ▸ segredos e dados reais barrados por hook de pré-commit e por CI ▸ app privado só pela rede privada (tailnet), sem abrir porta na internet ▸ entrega separada de aplicação: o CI envia a imagem, uma pessoa aplica ▸ imagem com tag imutável, nunca `latest` ▸ backup só vale depois de uma restauração ensaiada e registrada</desc>
+<style>text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace}</style>
+<rect x="1" y="1" width="898" height="252" rx="10" fill="#0a1812" stroke="#1f3a2c" stroke-width="1.5"/>
+<path d="M1 11a10 10 0 0 1 10-10h878a10 10 0 0 1 10 10v26H1z" fill="#0d1f17"/>
+<line x1="1" y1="37" x2="899" y2="37" stroke="#1f3a2c"/>
+<circle cx="22" cy="19" r="5" fill="#4b6e59"/><circle cx="40" cy="19" r="5" fill="#4b6e59"/><circle cx="58" cy="19" r="5" fill="#4b6e59"/>
+<text x="80" y="24" font-size="13" fill="#9bbba7">rafael@floresta: ~/principios</text>
+<text x="24" y="64" font-size="16" xml:space="preserve"><tspan fill="#4fb87c">$ </tspan><tspan fill="#e1ece4">cat principios.md  # o que aprendi construindo meus próprios sistemas</tspan></text>
+<text x="24" y="92" font-size="16" xml:space="preserve"><tspan fill="#e0b85c">▸ </tspan><tspan fill="#e1ece4">segredos e dados reais barrados por hook de pré-commit e por CI</tspan></text>
+<text x="24" y="120" font-size="16" xml:space="preserve"><tspan fill="#e0b85c">▸ </tspan><tspan fill="#e1ece4">app privado só pela rede privada (tailnet), sem abrir porta na internet</tspan></text>
+<text x="24" y="148" font-size="16" xml:space="preserve"><tspan fill="#e0b85c">▸ </tspan><tspan fill="#e1ece4">entrega separada de aplicação: o CI envia a imagem, uma pessoa aplica</tspan></text>
+<text x="24" y="176" font-size="16" xml:space="preserve"><tspan fill="#e0b85c">▸ </tspan><tspan fill="#e1ece4">imagem com tag imutável, nunca `latest`</tspan></text>
+<text x="24" y="204" font-size="16" xml:space="preserve"><tspan fill="#e0b85c">▸ </tspan><tspan fill="#e1ece4">backup só vale depois de uma restauração ensaiada e registrada</tspan></text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" role="img" aria-labelledby="t d">
+<title id="t">rafael@floresta: ~/o-que-faco</title><desc id="d">$ ls -1 ~/o-que-faco/ vulnerabilidades/  priorizar por exposição e exploração, não só por CVSS cloud-aws/         detecção, logs, WAF e o custo de cada controle automacao/         Python para integrar ferramentas e tirar trabalho manual conhecimento/      wiki de segurança operada com agentes de IA</desc>
+<style>text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace}</style>
+<rect x="1" y="1" width="898" height="224" rx="10" fill="#e4eee2" stroke="#bcd3bf" stroke-width="1.5"/>
+<path d="M1 11a10 10 0 0 1 10-10h878a10 10 0 0 1 10 10v26H1z" fill="#f1f6ef"/>
+<line x1="1" y1="37" x2="899" y2="37" stroke="#bcd3bf"/>
+<circle cx="22" cy="19" r="5" fill="#8fae98"/><circle cx="40" cy="19" r="5" fill="#8fae98"/><circle cx="58" cy="19" r="5" fill="#8fae98"/>
+<text x="80" y="24" font-size="13" fill="#3b5a47">rafael@floresta: ~/o-que-faco</text>
+<text x="24" y="64" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">ls -1 ~/o-que-faco/</tspan></text>
+<text x="24" y="92" font-size="16" xml:space="preserve"><tspan fill="#256f44">vulnerabilidades/  </tspan><tspan fill="#3b5a47">priorizar por exposição e exploração, não só por CVSS</tspan></text>
+<text x="24" y="120" font-size="16" xml:space="preserve"><tspan fill="#256f44">cloud-aws/         </tspan><tspan fill="#3b5a47">detecção, logs, WAF e o custo de cada controle</tspan></text>
+<text x="24" y="148" font-size="16" xml:space="preserve"><tspan fill="#256f44">automacao/         </tspan><tspan fill="#3b5a47">Python para integrar ferramentas e tirar trabalho manual</tspan></text>
+<text x="24" y="176" font-size="16" xml:space="preserve"><tspan fill="#256f44">conhecimento/      </tspan><tspan fill="#3b5a47">wiki de segurança operada com agentes de IA</tspan></text>
+</svg>
