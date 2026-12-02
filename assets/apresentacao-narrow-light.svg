@@ -1,32 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="744" viewBox="0 0 480 744" role="img" aria-labelledby="t d">
-<title id="t">rafael@floresta: ~</title><desc id="d">$ cat sobre.txt Engenheiro de segurança com origem em infraestrutura e DevOps. Gestão de vulnerabilidades e segurança na AWS: priorizo risco, descubro o dono de cada problema e automatizo o caminho até a correção. $ ls -1 ~/o-que-faco/ vulnerabilidades/   priorizar por exposição e exploração, não   só por CVSS cloud-aws/   detecção, logs, WAF e o custo de cada   controle automacao/   Python para integrar ferramentas e tirar   trabalho manual conhecimento/   wiki de segurança operada com agentes de   IA $ ls stack/ python/  aws/  terraform/  docker/ kubernetes/  ansible/  linux/</desc>
-<style>text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace}</style>
-<rect x="1" y="1" width="478" height="742" rx="10" fill="#e4eee2" stroke="#bcd3bf" stroke-width="1.5"/>
-<path d="M1 11a10 10 0 0 1 10-10h458a10 10 0 0 1 10 10v26H1z" fill="#f1f6ef"/>
-<line x1="1" y1="37" x2="479" y2="37" stroke="#bcd3bf"/>
-<circle cx="22" cy="19" r="5" fill="#8fae98"/><circle cx="40" cy="19" r="5" fill="#8fae98"/><circle cx="58" cy="19" r="5" fill="#8fae98"/>
-<text x="80" y="24" font-size="13" fill="#3b5a47">rafael@floresta: ~</text>
-<text x="24" y="64" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">cat sobre.txt</tspan></text>
-<text x="24" y="92" font-size="16" fill="#3b5a47" xml:space="preserve">Engenheiro de segurança com origem em</text>
-<text x="24" y="120" font-size="16" fill="#3b5a47" xml:space="preserve">infraestrutura e DevOps.</text>
-<text x="24" y="148" font-size="16" fill="#3b5a47" xml:space="preserve">Gestão de vulnerabilidades e segurança na</text>
-<text x="24" y="176" font-size="16" fill="#3b5a47" xml:space="preserve">AWS: priorizo risco,</text>
-<text x="24" y="204" font-size="16" fill="#3b5a47" xml:space="preserve">descubro o dono de cada problema e</text>
-<text x="24" y="232" font-size="16" fill="#3b5a47" xml:space="preserve">automatizo o caminho até a correção.</text>
-<text x="24" y="274" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">ls -1 ~/o-que-faco/</tspan></text>
-<text x="24" y="302" font-size="16" fill="#256f44">vulnerabilidades/</text>
-<text x="24" y="330" font-size="16" fill="#3b5a47" xml:space="preserve">  priorizar por exposição e exploração, não</text>
-<text x="24" y="358" font-size="16" fill="#3b5a47" xml:space="preserve">  só por CVSS</text>
-<text x="24" y="386" font-size="16" fill="#256f44">cloud-aws/</text>
-<text x="24" y="414" font-size="16" fill="#3b5a47" xml:space="preserve">  detecção, logs, WAF e o custo de cada</text>
-<text x="24" y="442" font-size="16" fill="#3b5a47" xml:space="preserve">  controle</text>
-<text x="24" y="470" font-size="16" fill="#256f44">automacao/</text>
-<text x="24" y="498" font-size="16" fill="#3b5a47" xml:space="preserve">  Python para integrar ferramentas e tirar</text>
-<text x="24" y="526" font-size="16" fill="#3b5a47" xml:space="preserve">  trabalho manual</text>
-<text x="24" y="554" font-size="16" fill="#256f44">conhecimento/</text>
-<text x="24" y="582" font-size="16" fill="#3b5a47" xml:space="preserve">  wiki de segurança operada com agentes de</text>
-<text x="24" y="610" font-size="16" fill="#3b5a47" xml:space="preserve">  IA</text>
-<text x="24" y="652" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">ls stack/</tspan></text>
-<text x="24" y="680" font-size="16" fill="#3b5a47" xml:space="preserve">python/  aws/  terraform/  docker/</text>
-<text x="24" y="708" font-size="16" fill="#3b5a47" xml:space="preserve">kubernetes/  ansible/  linux/</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="601" viewBox="0 0 480 601" role="img" aria-labelledby="t d">
+<title id="t">Terminal de Rafael Carreiro</title><desc id="d">$ whoami rafael carreiro · engenheiro de segurança $ cat sobre.txt Origem em infraestrutura e DevOps. Hoje cuido de gestão de vulnerabilidades e segurança na AWS: priorizo o risco, acho o dono e automatizo o caminho até a correção. $ ls ~/o-que-faco vulnerabilidades/  cloud-aws/ automacao/  conhecimento/ $ ls stack/ python  aws  terraform  docker kubernetes  ansible  linux $ ls ~/comunidade flisol-2017/  flisol-2021/ oeste-hacker-clube/</desc>
+<style>text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace}.blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}.sway{animation:sway 6s ease-in-out infinite}@keyframes sway{0%,100%{opacity:1}50%{opacity:.85}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="478" height="599" rx="10" fill="#e4eee2" stroke="#bcd3bf" stroke-width="1.5"/><path d="M1 11a10 10 0 0 1 10-10h458a10 10 0 0 1 10 10v26H1z" fill="#f1f6ef"/><line x1="1" y1="37" x2="479" y2="37" stroke="#bcd3bf"/><circle cx="22" cy="19" r="5" fill="#8fae98"/><circle cx="40" cy="19" r="5" fill="#8fae98"/><circle cx="58" cy="19" r="5" fill="#8fae98"/><text x="80" y="24" font-size="13" fill="#3b5a47">rafael@floresta: ~</text>
+<text x="24" y="70" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">whoami</tspan></text>
+<text x="24" y="97" font-size="16" fill="#7d5311" xml:space="preserve">rafael carreiro · engenheiro de</text>
+<text x="24" y="124" font-size="16" fill="#7d5311" xml:space="preserve">segurança</text>
+<text x="24" y="161" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">cat sobre.txt</tspan></text>
+<text x="24" y="188" font-size="16" fill="#3b5a47" xml:space="preserve">Origem em infraestrutura e DevOps. Hoje</text>
+<text x="24" y="215" font-size="16" fill="#3b5a47" xml:space="preserve">cuido de gestão de vulnerabilidades e</text>
+<text x="24" y="242" font-size="16" fill="#3b5a47" xml:space="preserve">segurança na AWS: priorizo o risco, acho o</text>
+<text x="24" y="269" font-size="16" fill="#3b5a47" xml:space="preserve">dono e automatizo o caminho até a correção.</text>
+<text x="24" y="306" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">ls ~/o-que-faco</tspan></text>
+<text x="24" y="333" font-size="16" fill="#256f44" xml:space="preserve">vulnerabilidades/  cloud-aws/</text>
+<text x="24" y="360" font-size="16" fill="#256f44" xml:space="preserve">automacao/  conhecimento/</text>
+<text x="24" y="397" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">ls stack/</tspan></text>
+<text x="24" y="424" font-size="16" fill="#256f44" xml:space="preserve">python  aws  terraform  docker</text>
+<text x="24" y="451" font-size="16" fill="#256f44" xml:space="preserve">kubernetes  ansible  linux</text>
+<text x="24" y="488" font-size="16" xml:space="preserve"><tspan fill="#1f6b40">$ </tspan><tspan fill="#16251c">ls ~/comunidade</tspan></text>
+<text x="24" y="515" font-size="16" fill="#256f44" xml:space="preserve">flisol-2017/  flisol-2021/</text>
+<text x="24" y="542" font-size="16" fill="#256f44" xml:space="preserve">oeste-hacker-clube/</text>
+<text x="24" y="579" font-size="16" fill="#1f6b40">$ <tspan class="blink" fill="#16251c">▌</tspan></text>
+
 </svg>

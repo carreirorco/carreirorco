@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" role="img" aria-labelledby="t d">
+<title id="t">Sessão do tmux com os projetos</title><desc id="d">no ar agenda-missas, agenda.saojudaspederneiras.com.br: PWA com a agenda mensal da paróquia, um JSON por mês calculadora-satoshi, calculadorasatoshi.com: satoshis em reais com a cotação do Bitcoin ao vivo privado · mostro numa conversa wiki-seguranca: base de conhecimento com 7 agentes de IA app-catequese: em construção · Next.js · PostgreSQL sistema-consagracao: gestão de consagrados · Next.js · PostgreSQL karreiro-kb: wiki pessoal com LLM · Python · Obsidian</desc>
+<style>text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace}</style>
+<rect x="1" y="1" width="898" height="408" rx="10" fill="#0a1812" stroke="#1f3a2c" stroke-width="1.5"/><path d="M1 11a10 10 0 0 1 10-10h878a10 10 0 0 1 10 10v26H1z" fill="#0d1f17"/><line x1="1" y1="37" x2="899" y2="37" stroke="#1f3a2c"/><circle cx="22" cy="19" r="5" fill="#4b6e59"/><circle cx="40" cy="19" r="5" fill="#4b6e59"/><circle cx="58" cy="19" r="5" fill="#4b6e59"/><text x="80" y="24" font-size="13" fill="#9bbba7">rafael@floresta: ~ — tmux attach -t projetos</text>
+<line x1="1" y1="72" x2="899" y2="72" stroke="#1f3a2c"/>
+<rect x="18" y="61" width="62" height="20" fill="#0a1812"/><text x="28" y="76" font-size="13" fill="#e0b85c">no ar</text>
+<text x="24" y="104" font-size="16" xml:space="preserve"><tspan fill="#4fb87c">● </tspan><tspan fill="#7ad9a1">agenda-missas</tspan><tspan fill="#4fb87c">   ↗ agenda.saojudaspederneiras.com.br</tspan></text>
+<text x="42" y="130" font-size="15" fill="#9bbba7">PWA com a agenda mensal da paróquia, um JSON por mês</text>
+<text x="24" y="162" font-size="16" xml:space="preserve"><tspan fill="#4fb87c">● </tspan><tspan fill="#7ad9a1">calculadora-satoshi</tspan><tspan fill="#4fb87c">   ↗ calculadorasatoshi.com</tspan></text>
+<text x="42" y="188" font-size="15" fill="#9bbba7">satoshis em reais com a cotação do Bitcoin ao vivo</text>
+<line x1="1" y1="230" x2="899" y2="230" stroke="#1f3a2c"/>
+<rect x="18" y="219" width="272" height="20" fill="#0a1812"/><text x="28" y="234" font-size="13" fill="#e0b85c">privado · mostro numa conversa</text>
+<text x="24" y="262" font-size="16" xml:space="preserve"><tspan fill="#9bbba7">○ </tspan><tspan fill="#7ad9a1">wiki-seguranca       </tspan><tspan fill="#9bbba7">base de conhecimento com 7 agentes de IA</tspan></text>
+<text x="24" y="288" font-size="16" xml:space="preserve"><tspan fill="#9bbba7">○ </tspan><tspan fill="#7ad9a1">app-catequese        </tspan><tspan fill="#9bbba7">em construção · Next.js · PostgreSQL</tspan></text>
+<text x="24" y="314" font-size="16" xml:space="preserve"><tspan fill="#9bbba7">○ </tspan><tspan fill="#7ad9a1">sistema-consagracao  </tspan><tspan fill="#9bbba7">gestão de consagrados · Next.js · PostgreSQL</tspan></text>
+<text x="24" y="340" font-size="16" xml:space="preserve"><tspan fill="#9bbba7">○ </tspan><tspan fill="#7ad9a1">karreiro-kb          </tspan><tspan fill="#9bbba7">wiki pessoal com LLM · Python · Obsidian</tspan></text>
+<path d="M1 379h898v21a10 10 0 0 1-10 10h-878a10 10 0 0 1-10-10z" fill="#4fb87c"/><text x="16" y="399" font-size="14" font-weight="700" fill="#07140e" xml:space="preserve">[floresta]  0:projetos*</text><text x="884" y="399" font-size="14" text-anchor="end" fill="#07140e">rafael@floresta</text>
+</svg>
